@@ -263,6 +263,7 @@ in the logging macros).
 | [`docs/architecture/SystemArch.md`](docs/architecture/SystemArch.md) | Full architecture rationale |
 | [`docs/architecture/MemoryLayout.md`](docs/architecture/MemoryLayout.md) | Memory layout & footprint analysis |
 | [`docs/architecture/StateMachines.md`](docs/architecture/StateMachines.md) | ISO-TP and UDS session FSMs |
+| [`study/ECUS_Study_Guide.md`](study/ECUS_Study_Guide.md) | Consolidated single-file study guide (CAN, LIN, ISO-TP, UDS, ECUS project) |
 
 
 Doxygen-ready comments are present on every public function; generate
